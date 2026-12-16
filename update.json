@@ -1,12 +1,12 @@
 {
-  "build": 4,
-  "version": "2.2.0",
-  "apkUrl": "https://github.com/Qs710/closed-chat/releases/download/v2.2.0/closed-chat.apk",
-  "sha256": "deb9a0b06109ef50375d397d4323f69d006f1ec764db1962ddd81345606291de",
+  "build": 5,
+  "version": "2.2.1",
+  "apkUrl": "https://github.com/Qs710/closed-chat/releases/download/v2.2.1/closed-chat.apk",
+  "sha256": "39d61812620a831d27015b7605374b0c5e3d2b85f5411fe2453b2e46ae8b3a71",
   "notes": [
-    "رقم معرّف لكل حساب",
-    "إدخال رمز الدعوة كتابةً",
-    "زر التحقق من التحديثات"
+    "مظهر أوضح وأزرار مستديرة",
+    "ترحيب لمن ليس معه أحد",
+    "خط عريض للمحادثات غير المقروءة"
   ],
   "force": true
 }
