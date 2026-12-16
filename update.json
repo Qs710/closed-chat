@@ -1,0 +1,14 @@
+{
+  "build": 3,
+  "version": "2.1.0",
+  "apkUrl": "https://github.com/Qs710/closed-chat/releases/download/v2.1.0/closed-chat.apk",
+  "sha256": "081679fddd8573476d7faad4d7ef98e382eee781fe284db1762247d8ca1a93df",
+  "notes": [
+    "دخول باسم وكلمة مرور وتحقق بخطوتين",
+    "مراسلة بلا إنترنت",
+    "ملصقات ورسائل صوتية",
+    "دردشة مؤقتة وحذف الدردشة",
+    "قفل بالبصمة"
+  ],
+  "force": true
+}
